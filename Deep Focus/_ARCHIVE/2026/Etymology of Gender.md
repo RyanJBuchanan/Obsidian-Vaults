@@ -1,0 +1,1 @@
+The word "gender" is most closely related to *genre*; it is derived from "genus" meaning style, kind, nation, or species. Coincidentally, in math, genus is the number of holes. #language/words 

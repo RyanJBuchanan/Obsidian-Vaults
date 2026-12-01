@@ -1,0 +1,6 @@
+Let $\mathrm{PV}$ be the category of polyvector fields. Then, we seek a category 
+$$\mathbf{PV}_{/ \square}$$
+formed over the "slices" $\mathbb{k}_{\ell} \subset \mathbb{K}$ containing a "distinguished" subspace (called the zero-neighborhood) of the vector-space $\mathbb{K}^n$, which is locally the product of $n$ $1$-dimensional subspaces containing a point $\square \ell$.  Under the identity $\diamondsuit^0 \ell = \square \ell$ as in [[Modal Logic]], we can identify the category $\mathbf{PV}_{/ \square}$ with the subcategory of polyvector fields containing lines through the origin, or in other words, the category of *projective subspaces* of a field $\mathbb{K}$. This subcategory is full and reflective, meaning that every isomorphism $\ell \cong \ell'$ in the original belongs also to the subcategory and vice-versa. Thus, we are weeding out only the "degenerate" symmetries.
+
+### Physical Interpretation
+This is the category of string [[Worldvolume|worldvolumes]] passing through the present of a [[Light cones|lightcone]]. 

@@ -1,0 +1,1 @@
+Guy gets famous whining about his life; Make-a-Wish kid wants to see Clavicular before he dies to mog everyone in the afterlife. Instead, the guy who got famous whining about his life shows up.

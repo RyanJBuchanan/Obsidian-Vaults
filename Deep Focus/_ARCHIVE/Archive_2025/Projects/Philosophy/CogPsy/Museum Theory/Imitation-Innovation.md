@@ -1,0 +1,1 @@
+Imitation-innovation is a [[CO Dipole|dipole]] referring to the axis of conformity to previous manifestations. The imitative extreme represents the replication of previous efforts, whether successful or unsuccessful, while the innovative extreme corresponds to one's abilities to act outside of their mental repository of known efforts. 

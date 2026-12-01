@@ -1,0 +1,3 @@
+"The internal states, housing the TN, can only influence  active states, while external states can only influence sensory states." - *[[Thoughtseed|Thoughtseeds]]*, p.6
+
+Speculation: in the case of hallucination, the sensory states enjoy rapid communication with the active states, resulting in a nearly instantaneous projection of the thoughtseed into sensory experience. #neurodiversity/Schizophrenia

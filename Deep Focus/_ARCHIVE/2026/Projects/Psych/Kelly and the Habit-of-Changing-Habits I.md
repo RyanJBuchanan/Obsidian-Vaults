@@ -1,0 +1,3 @@
+The [[Habit-of-changing-habits|habit-of-changing-habits]] may come either from a *refocusing* or a change in the *range of convenience* of one's schemata, and these are not necessarily mutually exclusive; the range of convenience can be stress-tested, and fine-tuned, according to the narrowing or expanding of focus. Necessarily, in order to rewrite the "higher habits," one must widen from the specifics *superordinate* (thus, abstract) set of [[Considerata|considerata]]. 
+
+C.f. [[Permeability]]

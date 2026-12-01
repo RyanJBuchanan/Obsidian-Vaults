@@ -1,0 +1,4 @@
+
+[Go to annotation](zotero://open-pdf/library/items/8VQ29CDJ?page=10&annotation=QP36ZZT7) “This habit‐of‐changing‐habits‐under‐a‐feeling constitutes a method of grasping meaning from contingency and flux, rather than being stymied by it. Nursing moves chance events along semiotically, with the signs and interpretants afforded by the chance event, which motivate a fine‐tuned and intensive attention to change, bringing a chance event into a sharper focus, through the steps iterated above. Nurses change the focus of their practice, entertain new efforts, and by those very efforts move the chance event along in ways it would or could not without these “purposeful” semiotic efforts.” ([Bender, 2025, p. 10](zotero://select/library/items/VZSU33G8))
+
+This leads to the idea of  [[The Everyman as a Clinician]].

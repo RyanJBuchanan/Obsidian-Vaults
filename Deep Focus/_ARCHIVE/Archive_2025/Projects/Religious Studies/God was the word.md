@@ -1,0 +1,1 @@
+In the beginning was the Word, and the Word was with God, and God was the Word. All things were made by him, and without him was not anything made that was made. In him was life, and the life was the light of men. And the light shineth in darkness. He was the true light, which lighteth every man that cometh into the world (John 1:1, 3–4, 9). #language/words 

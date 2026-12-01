@@ -1,0 +1,3 @@
+In Carl Jung's conception, the human psyche is embedded into a hierarchical structure governed by the **collective unconscious.** The personal unconscious of the individual is a subset of the the collective unconscious, with its own [[Markov Blankets|Markov blanket]], and the conscious of the individual is further yet a subset of the personal unconscious. In this way, an individual's psychic life is [[Holon|holonic]]. 
+
+#People/Jung

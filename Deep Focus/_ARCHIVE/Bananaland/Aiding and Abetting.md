@@ -1,0 +1,1 @@
+"When's the last time you've abetted someone without first aiding them?"

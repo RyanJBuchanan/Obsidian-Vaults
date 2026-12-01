@@ -1,0 +1,6 @@
+"Because diagnosis normally involves communication, that is, a dialogue, the physician becomes inseparable from the 'system' that he attempts to observe."
+	- Staiano, *Interpreting signs...* p.12
+
+C.f. [[The Everyman as a Clinician]]: A person must communicate his or her [[Goals and their Relevance to Medicine|goals]] to themselves [[Intrapersonal communication|internally]] in order to organize their life around them meaningfully. (c.f. [[Considerata]])
+	"[The] internal events taking place within the afflicted individual *are not directly available to the diagnostician.* He must, indeed, mediate them, either through verbal transactions, observations of intersubjective signs, [or] through the acquisition of those signs which are ultimately interpreted by the diagnostician but initially 'observed' or 'visualized' through the diagnostician's *technological extensions*."
+		Emphasis my own; note that in the case of an individual acting as their own clinician, the interpersonal realm is subsumed under "technological extensions"; the availability of internal events here is immediate, though one does not have full access to his/her subconscious.

@@ -1,0 +1,6 @@
+
+#Religion/Christianity/LDS #Religion/Bahai
+
+"In regard to our religion, I will say that it embraces every principle of truth and intelligence pertaining to us as moral, intellectual, mortal and immortal beings, pertaining to this world and the world that is to come. We are open to truth of every kind, no matter whence it comes, where it originates, or who believes in it. Truth, when preceded by the little word “all,” comprises everything that has ever existed or that ever will exist and be known by and among men in time and through the endless ages of eternity. And it is the duty of all intelligent beings who are responsible and amenable to God for their acts, to search after truth, and to permit it to influence them and their acts and general course in life, independent of all bias or preconceived notions, however specious and plausible they may be." *Teachings of Presidents of the Church: John Taylor*, **Chapter 23** 
+
+C.f.: [[Principles of the Bahá'í Faith|Bahá'í Faith, Principle #5]]

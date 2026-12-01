@@ -1,0 +1,1 @@
+"Technique has become autonomous; it... obeys its own laws and [has] renounced all tradition." - Ellul, *Technological Society* (p. 14) #technics 

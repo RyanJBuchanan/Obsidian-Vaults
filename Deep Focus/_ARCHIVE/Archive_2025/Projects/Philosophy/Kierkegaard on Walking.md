@@ -1,0 +1,2 @@
+"Above all, do not lose your desire to walk: every day I walk myself into a state  ofwell-being and walk away from every illness; I have walked myself into my best thoughts, and I know of no thought so burdensome that one cannot walk away from it." - #People/Kierkegaard, letter to Jette 
+			Available in *Kierkegaard's Writings XXV: Letters and Documents*

@@ -1,0 +1,3 @@
+If one were to envision a past experience, in full detail; for instance, a walk, and remember every iota of stimuli -- the leaves, the feeling of each gust of wind, and every noise heard therein -- it would be such an enormous amount of data that there would be little time to reflect on obsessional neuroses. By paying undue attention to certain aspects, a [[Cognitive Distortion|gross distortion]] occurs in which they occupy much more of one's [[Psych. Notes I|dhammâ]] than an objective assessment would predict. 
+
+In such a situation, one develops a *complex* which drains #attention away from competing, and oftentimes more desirable, targets, and leaves behind a [[Attention Residue|residue]] each time. 

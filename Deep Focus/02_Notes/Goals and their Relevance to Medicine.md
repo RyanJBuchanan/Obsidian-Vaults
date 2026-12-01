@@ -1,0 +1,1 @@
+Thesis: the formation and identification of goals (i.e., one's "purpose") is equivalent to a diagnostic procedure in which the [[The Everyman as a Clinician|everyman is treated as a clinician]]. 
